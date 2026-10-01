@@ -23,3 +23,10 @@ body {
   paint-order: stroke fill;
   -webkit-text-stroke: 6px #ffe14a;
 }
+
+.popup-title {
+  color: #fa1e00;
+  font-weight: 900;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px #ffe14a;
+}
